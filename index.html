@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>My clicker Game</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <div class="game">
+      <h1>My clicker game</h1>
+
+      <div class="buttons">
+        <button id="click-btn" onclick="addPoint()">Click here</button>
+        <button id="upgrade-btn" onclick="upgrade()">Upgrade</button>
+        <button id="auto-btn" onclick="buyAutoClicker()">Buy Auto</button>
+      </div>
+
+      <div class="stats">
+        <p>Poeng: <span id="score-el">0</span></p>
+        <p>Upgrade cost: <span id="upgrade-el">25</span></p>
+        <p>Klikkverdi: <span id="clickvalue-el">1</span></p>
+        <p>Level <span id="level-el">1</span></p>
+        <p>Auto per sekund: <span id="auto-el">0</span></p>
+        <p>Auto cost: <span id="autocost-el">25</span></p>
+      </div>
+    </div>
+
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
